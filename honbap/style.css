@@ -47,3 +47,19 @@
 .timer-complete-actions .primary {min-height: 52px;}
 .timer-hero.timer-completed {height: 225px;}
 .timer-completed + .timer-ring-wrap {width: 200px; height: 200px;}
+
+/* Dedicated high resolution photos, preserving their natural proportions. */
+.photo.food-photo>img{inset:0;width:100%;height:100%;object-fit:cover;object-position:center;max-width:100%}
+.crisp-logo{display:grid;place-items:center;background:#df4d25;color:white;font-family:Title,serif;font-size:25px;line-height:1}
+.hero{position:relative;overflow:hidden;min-height:240px;text-align:left;background:#403023;color:#fff}
+.hero>.food-photo{position:absolute;inset:0;width:100%;height:100%}
+.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#20160fe6 0%,#20160f9c 47%,#20160f08 100%)}
+.hero-copy{position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-start;padding:24px 20px;gap:10px}
+.hero-copy small{font-size:12px;color:#ffbc8d;letter-spacing:.08em}
+.hero-copy strong{font-family:Title,serif;font-weight:400;font-size:29px;line-height:1.35;letter-spacing:-.04em}
+.hero-copy>span{font-size:13px;line-height:1.5;color:#f6eadd}
+.hero-copy b{background:#d84820;border-radius:24px;padding:10px 15px;font-size:13px}
+.closing{display:flex;align-items:center;justify-content:space-between;gap:14px;background:#f5dfcb;padding:20px 16px;text-align:left;color:#493023}
+.closing>span{font-family:Title,serif;font-size:18px;line-height:1.5}
+.closing b{font-size:12px;background:#b33a1c;color:#fff;padding:12px;border-radius:24px;white-space:nowrap}
+.timer-hero>.food-photo{width:100%;object-position:center}.timer-hero:after{background:linear-gradient(90deg,#2d1b14ed,#2d1b1480 55%,#2d1b1410)}
